@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "omniboard": {
+      "type": "http",
+      "url": "https://omniboard.tv/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "omniboard",
+  "owner": { "name": "OmniBoard", "url": "https://omniboard.tv" },
+  "metadata": { "description": "OmniBoard 官方插件市场：在 WorkBuddy 里生成图片与视频，结果直接落到 OmniBoard 画布。" },
+  "plugins": [
+    {
+      "name": "omniboard",
+      "source": "./omniboard",
+      "description": "在 WorkBuddy 里调用 OmniBoard 生成图片和视频、读写画布，结果直接出现在你的画布上。",
+      "category": "creative",
+      "keywords": ["omniboard", "canvas", "image", "video", "画布", "生图", "生视频"]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "omniboard",
+  "version": "0.2.0",
+  "description": "在 WorkBuddy 里调用 OmniBoard：出图、出视频、读写画布，结果直接落到 OmniBoard 画布继续创作。",
+  "author": { "name": "OmniBoard", "url": "https://omniboard.tv" },
+  "homepage": "https://omniboard.tv/developer/access-keys",
+  "repository": "https://github.com/aimerfeng/omniboard-workbuddy-plugin",
+  "keywords": ["omniboard", "canvas", "image", "video", "画布"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
